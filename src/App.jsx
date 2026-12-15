@@ -92,7 +92,7 @@ function App() {
           </button>
           <h1>Princess Moro</h1>
           <p className="sub">Interior Design Portfolio</p>
-          <p>Interior Design and Technology, Level 100</p>
+          <p>Interior Design and Technology, Level 200</p>
           <p>Accra Technical University</p>
           <p className="application">Application for Industrial Attachment / Internship</p>
           <div className="cta">
@@ -120,7 +120,7 @@ function App() {
           <h2>About Me</h2>
           <div className="grid">
             <div>
-              <p>Hi, I'm Princess Moro, a Level 100 student of Interior Design and Technology at Accra Technical University. I love turning small spaces into places that feel calm, comfortable and easy to live in.</p>
+              <p>Hi, I'm Princess Moro, a Level 200 student of Interior Design and Technology at Accra Technical University. I love turning small spaces into places that feel calm, comfortable and easy to live in.</p>
               <p>I'm at the start of my journey and I'm looking for an attachment where I can learn how real projects are run, and bring my energy and willingness to learn to your team.</p>
               <p>The project in this portfolio is my apartment design, from the first floor plan to the final renders. It taught me how much thought goes into fitting sleeping, working, cooking and relaxing into one compact space.</p>
             </div>
