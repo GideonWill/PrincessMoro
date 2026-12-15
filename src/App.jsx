@@ -3,7 +3,7 @@ import { useEffect, useState } from 'react';
 const assets = '/assets';
 
 const galleryImages = [
-  { src: `${assets}/portfolio-1.jpg`, alt: 'Portrait of Princess Moro' },
+  { src: `${assets}/profile.png`, alt: 'Portrait of Princess Moro' },
   { src: `${assets}/portfolio-3.jpg`, alt: 'Kitchen render with timber ceiling, open shelving and island' },
   { src: `${assets}/portfolio-4.jpg`, alt: 'Floor plan' },
   { src: `${assets}/portfolio-5.jpg`, alt: 'Furniture layout plan' },
@@ -95,8 +95,8 @@ function App() {
       <div id="scrollProgress" style={{ width: `${progress}%` }} />
       <header className="hero" id="top">
         <div className="t">
-          <button className="portrait-button" onClick={() => openImage(`${assets}/portfolio-1.jpg`)}>
-            <img className="me" src={`${assets}/portfolio-1.jpg`} alt="Portrait of Princess Moro" />
+          <button className="portrait-button" onClick={() => openImage(`${assets}/profile.png`)}>
+            <img className="me" src={`${assets}/profile.png`} alt="Portrait of Princess Moro" />
           </button>
           <h1>Princess Moro</h1>
           <p className="sub">Interior Design Portfolio</p>
