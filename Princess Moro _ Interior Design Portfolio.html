@@ -50,6 +50,10 @@ figure{margin:0 0 22px}
 figure img{width:100%;border-radius:10px;border:1px solid var(--line);background:#fff;cursor:zoom-in}
 figcaption{color:var(--muted);font-size:.85rem;margin-top:8px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.video-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.video-card{min-width:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px}
+.video-card video{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#15171c;border-radius:10px}
+.video-card h3{margin:12px 4px 2px}
 .contact a{display:block;padding:6px 0;text-decoration:none}
 .contact a:hover{color:var(--gold)}
 footer{text-align:center;color:var(--muted);font-size:.85rem;padding:32px 20px 48px}
@@ -61,7 +65,7 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:32px 20px 4
 #backToTop{position:fixed;right:20px;bottom:20px;width:44px;height:44px;border-radius:50%;border:0;background:var(--gold);color:#20232b;font-size:1.1rem;cursor:pointer;opacity:0;transform:translateY(12px);pointer-events:none;transition:.25s;z-index:12}
 #backToTop.on{opacity:1;transform:none;pointer-events:auto}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}section.reveal{opacity:1;transform:none;transition:none}}
-@media(max-width:720px){.hero{grid-template-columns:1fr;min-height:0}.hero .im{order:-1;min-height:300px}.hero .t{padding:36px 22px}.grid,.two{grid-template-columns:1fr}section{padding:40px 18px}}
+@media(max-width:720px){.hero{grid-template-columns:1fr;min-height:0}.hero .im{order:-1;min-height:300px}.hero .t{padding:36px 22px}.grid,.two,.video-grid{grid-template-columns:1fr}section{padding:40px 18px}}
 </style>
 </head>
 <body>
@@ -72,7 +76,7 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:32px 20px 4
 </header>
 <div id="scrollProgress"></div>
 <nav aria-label="Portfolio sections">
-  <a href="#about">About</a><a href="#project">Project</a><a href="#plans">Plans</a><a href="#renders">Renders</a><a href="#model">3D Model</a><a href="#additional-projects">More Work</a><a href="#contact">Contact</a>
+  <a href="#about">About</a><a href="#project">Project</a><a href="#plans">Plans</a><a href="#renders">Renders</a><a href="#model">3D Model</a><a href="#additional-projects">More Work</a><a href="#videos">Videos</a><a href="#contact">Contact</a>
   <div class="nav-tools"><button id="themeToggle" type="button" aria-label="Switch theme" title="Switch theme">☾</button></div>
 </nav>
 
@@ -112,6 +116,14 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:32px 20px 4
 <figure><img src="public/assets/additional-dining-detail.jpg" alt="Feature wall and display cabinet detail"><figcaption>Feature wall and display cabinet detail</figcaption></figure>
 <figure><img src="public/assets/additional-dining-render-4.jpg" alt="Wide view of the dining room"><figcaption>Wide view of the dining room</figcaption></figure>
 <figure><img src="public/assets/additional-exterior-render.jpg" alt="Contemporary home exterior and landscaped entrance"><figcaption>Contemporary home exterior and landscaped entrance</figcaption></figure>
+</div></section>
+
+<section id="videos" class="reveal"><h2>Project Videos</h2><p class="lead">Watch video walkthroughs of my design work.</p><div class="video-grid">
+<article class="video-card"><video controls playsinline preload="metadata" aria-label="Project walkthrough 1"><source src="public/videos/project-video-1.mp4" type="video/mp4">Your browser does not support HTML video.</video><h3>Project Walkthrough 1</h3></article>
+<article class="video-card"><video controls playsinline preload="metadata" aria-label="Project walkthrough 2"><source src="public/videos/project-video-2.mp4" type="video/mp4">Your browser does not support HTML video.</video><h3>Project Walkthrough 2</h3></article>
+<article class="video-card"><video controls playsinline preload="metadata" aria-label="Project walkthrough 3"><source src="public/videos/project-video-3.mp4" type="video/mp4">Your browser does not support HTML video.</video><h3>Project Walkthrough 3</h3></article>
+<article class="video-card"><video controls playsinline preload="metadata" aria-label="Project walkthrough 4"><source src="public/videos/project-video-4.mp4" type="video/mp4">Your browser does not support HTML video.</video><h3>Project Walkthrough 4</h3></article>
+<article class="video-card"><video controls playsinline preload="metadata" aria-label="Project walkthrough 5"><source src="public/videos/project-video-5.mp4" type="video/mp4">Your browser does not support HTML video.</video><h3>Project Walkthrough 5</h3></article>
 </div></section>
 
 <section id="contact" class="reveal"><h2>Let's Talk</h2><p class="lead">Thank you for taking the time to look through my work. I would be grateful for the chance to learn from your team.</p>

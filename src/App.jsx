@@ -1,6 +1,13 @@
 import { useEffect, useState } from 'react';
 
 const assets = '/assets';
+const portfolioVideos = [
+  'project-video-1.mp4',
+  'project-video-2.mp4',
+  'project-video-3.mp4',
+  'project-video-4.mp4',
+  'project-video-5.mp4',
+];
 
 const galleryImages = [
   { src: `${assets}/profile.png`, alt: 'Portrait of Princess Moro' },
@@ -87,7 +94,8 @@ function App() {
 
   const navItems = [
     ['about', 'About'], ['project', 'Project'], ['plans', 'Plans'],
-    ['renders', 'Renders'], ['model', '3D Model'], ['additional-projects', 'More Work'], ['contact', 'Contact'],
+    ['renders', 'Renders'], ['model', '3D Model'], ['additional-projects', 'More Work'],
+    ['videos', 'Videos'], ['contact', 'Contact'],
   ];
 
   return (
@@ -246,6 +254,22 @@ function App() {
               </button>
               <figcaption>Contemporary home exterior and landscaped entrance</figcaption>
             </figure>
+          </div>
+        </section>
+
+        <section id="videos" className="reveal">
+          <h2>Project Videos</h2>
+          <p className="lead">Watch video walkthroughs of my design work.</p>
+          <div className="video-grid">
+            {portfolioVideos.map((video, index) => (
+              <article className="video-card" key={video}>
+                <video controls playsInline preload="metadata" aria-label={`Project walkthrough ${index + 1}`}>
+                  <source src={`/videos/${video}`} type="video/mp4" />
+                  Your browser does not support HTML video.
+                </video>
+                <h3>Project Walkthrough {index + 1}</h3>
+              </article>
+            ))}
           </div>
         </section>
 
