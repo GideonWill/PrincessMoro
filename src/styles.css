@@ -45,6 +45,9 @@ figure{margin:0 0 22px}
 figure img,.image-button img{width:100%;border-radius:10px;border:1px solid var(--line);background:#fff}
 figcaption{color:var(--muted);font-size:.85rem;margin-top:8px}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.project-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.project-gallery figure{margin:0}
+.exterior-gallery{grid-template-columns:minmax(0,1fr)}
 .contact a{display:block;padding:6px 0;text-decoration:none}
 .contact a:hover{color:var(--gold)}
 .contact span{color:var(--muted)}

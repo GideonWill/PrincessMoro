@@ -14,6 +14,14 @@ const galleryImages = [
   { src: `${assets}/portfolio-10.jpg`, alt: 'Bedroom render' },
   { src: `${assets}/portfolio-11.jpg`, alt: 'SketchUp kitchen and living model' },
   { src: `${assets}/portfolio-12.jpg`, alt: 'SketchUp bedroom and wardrobe model' },
+  { src: `${assets}/additional-dining-model-1.jpg`, alt: 'Dining room design in SketchUp, view one' },
+  { src: `${assets}/additional-dining-render-1.jpg`, alt: 'Rendered dining room with sculptural lighting and marble finishes' },
+  { src: `${assets}/additional-exterior-render.jpg`, alt: 'Contemporary home exterior with landscaped entry' },
+  { src: `${assets}/additional-dining-model-2.jpg`, alt: 'Dining room design in SketchUp, view two' },
+  { src: `${assets}/additional-dining-render-2.jpg`, alt: 'Warm modern kitchen and bar counter render' },
+  { src: `${assets}/additional-dining-render-3.jpg`, alt: 'Dining area and hallway interior render' },
+  { src: `${assets}/additional-dining-detail.jpg`, alt: 'Dining room feature wall and display cabinet detail' },
+  { src: `${assets}/additional-dining-render-4.jpg`, alt: 'Wide view of the completed dining room interior' },
 ];
 
 function App() {
@@ -79,7 +87,7 @@ function App() {
 
   const navItems = [
     ['about', 'About'], ['project', 'Project'], ['plans', 'Plans'],
-    ['renders', 'Renders'], ['model', '3D Model'], ['contact', 'Contact'],
+    ['renders', 'Renders'], ['model', '3D Model'], ['additional-projects', 'More Work'], ['contact', 'Contact'],
   ];
 
   return (
@@ -205,6 +213,39 @@ function App() {
                 <figcaption>{caption}</figcaption>
               </figure>
             ))}
+          </div>
+        </section>
+
+        <section id="additional-projects" className="reveal">
+          <h2>Additional Projects</h2>
+          <p className="lead">More interior and exterior design work, including SketchUp studies and finished visualisations.</p>
+          <h3>Dining Room Design</h3>
+          <div className="project-gallery">
+            {[
+              ['additional-dining-model-1.jpg', 'Dining room design in SketchUp, view one', 'Dining room concept model in SketchUp'],
+              ['additional-dining-render-1.jpg', 'Rendered dining room with sculptural lighting and marble finishes', 'Dining room render with marble finishes and sculptural lighting'],
+              ['additional-dining-model-2.jpg', 'Dining room design in SketchUp, view two', 'Second SketchUp view of the dining room'],
+              ['additional-dining-render-2.jpg', 'Warm modern kitchen and bar counter render', 'Kitchen and bar counter render'],
+              ['additional-dining-render-3.jpg', 'Dining area and hallway interior render', 'Dining area leading into the hallway'],
+              ['additional-dining-detail.jpg', 'Dining room feature wall and display cabinet detail', 'Feature wall and display cabinet detail'],
+              ['additional-dining-render-4.jpg', 'Wide view of the completed dining room interior', 'Wide view of the dining room'],
+            ].map(([file, alt, caption]) => (
+              <figure key={file}>
+                <button className="image-button" onClick={() => openImage(`${assets}/${file}`)}>
+                  <img src={`${assets}/${file}`} alt={alt} loading="lazy" />
+                </button>
+                <figcaption>{caption}</figcaption>
+              </figure>
+            ))}
+          </div>
+          <h3>Exterior Design</h3>
+          <div className="project-gallery exterior-gallery">
+            <figure>
+              <button className="image-button" onClick={() => openImage(`${assets}/additional-exterior-render.jpg`)}>
+                <img src={`${assets}/additional-exterior-render.jpg`} alt="Contemporary home exterior with landscaped entry" loading="lazy" />
+              </button>
+              <figcaption>Contemporary home exterior and landscaped entrance</figcaption>
+            </figure>
           </div>
         </section>
 
